@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Camiseta Dry Fit | PortelaSports</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="navbar">
+    <div class="logo"><img src="image/logo.jpeg" alt=""></div>
+
+    <button id="menuBtn">☰</button>
+
+    <div class="icons">
+      <button id="loginBtn">👤</button>
+      <a href="checkout.html" class="cart-link">
+        🛒 <span id="cartCount">0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="product-container">
+
+  <!-- GALERIA -->
+  <section class="product-gallery">
+    <img src="image/nike X portela.png" alt="Camiseta Dry Fit Portela">
+  </section>
+
+  <!-- INFO -->
+  <section class="product-details">
+    <p class="breadcrumb">Home / Vestuário / tenis</p>
+
+    <h1 class="product-title">Nike X Portela Zoom</h1>
+
+    <div class="rating">
+      ⭐⭐⭐⭐⭐ <span>(+999 avaliações)</span>
+    </div>
+
+    <p class="price">R$ 799,99</p>
+    <p class="installments">ou 3x de R$ 266,66 sem juros</p>
+
+    <p class="description">
+      A mais nova colab entre Nike e PortelaSports, o nike zoom conhecido pela grande versatilidade para treinos e caminhas acompanha a sua mais nova combinações de cores!
+    </p>
+
+    <!-- TAMANHOS -->
+    <div class="sizes">
+      <span>Tamanho:</span>
+      <button>35</button>
+      <button>36</button>
+      <button>37</button>
+      <button>38</button>
+      <button>39</button>
+      <button>40</button>
+      <button>41</button>
+      <button>42</button>
+    </div>
+
+    <!-- CTA -->
+    <button class="buy-btn" onclick="addToCart(2,'Nike X Portela Zoom',799.99)">
+      Adicionar ao Carrinho
+    </button>
+
+    <p class="stock">✔ Produto em estoque</p>
+  </section>
+
+</main>
+
+<script src="js/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>PortelaSports</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="navbar">
+    <div class="logo"><img src="image/logo.jpeg" alt=""></div>
+
+    <button id="menuBtn">☰</button>
+
+    <div class="icons">
+      <button id="loginBtn">👤</button>
+      <a href="checkout.html" class="cart-link">
+        🛒 <span id="cartCount">0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<nav class="side-menu" id="sideMenu">
+  <a href="#">Início</a>
+  <a href="#">Esportes</a>
+  <a href="#">Aquáticos</a>
+  <a href="#">Vestuário</a>
+  <a href="#">Calçados</a>
+  <a href="#">Academia</a>
+  <a href="#">Bolsas & Acessórios</a>
+</nav>
+
+<!-- CAROUSEL -->
+<section class="carousel">
+
+  <button class="arrow prev">❮</button>
+  <button class="arrow next">❯</button>
+
+  <div class="slide active">
+    <img src="image/promoções da semana.png">
+    <div class="slide-text">☀️ A forma do sol de se viver!</div>
+  </div>
+
+  <div class="slide">
+    <img src="image/linha de academia.png">
+    <div class="slide-text">🏋️ Linha Academia Portela</div>
+  </div>
+
+  <div class="slide">
+    <img src="image/banners_portelasports.png">
+    <div class="slide-text">👟 Tênis em Destaque</div>
+  </div>
+
+  
+
+</section>
+
+<section class="products">
+  <h2>Novidades</h2>
+
+  <div class="product-grid">
+
+    <div class="product">
+      <img src="image/nike X portela.png">
+      <h3>Nike x Portela zoom</h3>
+      <p>R$ 799,99</p>
+      <button onclick="addToCart(1,'Tênis Portela Run',299.90)">Adicionar</button>
+      <a href="tenisportela.html">Ver produto</a>
+    </div>
+
+    <div class="product">
+      <img src="image/camisetanikexportela.png">
+      <h3>Camiseta Dry Fit Portela X Nike</h3>
+      <p>R$ 119,90</p>
+      <button onclick="addToCart(2,'Camiseta Dry Fit',119.90)">Adicionar</button>
+       <a href="camisetadryfit.html">Ver produto</a>
+    </div>
+
+    <div class="product">
+      <img src="image/halter.png">
+      <h3>Halter Portela High Perform</h3>
+      <p>R$ 199,90</p>
+      <button onclick="addToCart(3,'Halter 10kg',199.90)">Adicionar</button>
+       <a href="ha">Ver produto</a>
+    </div>
+
+    <div class="product">
+      <img src="image/raquetewilson.png">
+      <h3>Raquete Wilson X Portela</h3>
+      <p>R$ 459,99</p>
+      <button onclick="addToCart(3,'raquete profissional',459.99)">Adicionar</button>
+       <a href="raquete.html">Ver produto</a>
+    </div>
+
+    <div class="product">
+      <img src="image/bola da copa.png">
+      <h3>Bola Adidas Word Cup X Portela</h3>
+      <p>R$ 199,90</p>
+      <button onclick="addToCart(3,'bola de futebol de campo',199.90)">Adicionar</button>
+       <a href="bola.html">Ver produto</a>
+    </div>
+
+    <div class="product">
+      <img src="image/oculos-natação.png">
+      <h3>Oculos de natação</h3>
+      <p>R$ 39,90</p>
+      <button onclick="addToCart(3,'oculos de natação',39.90)">Adicionar</button>
+       <a href="oculos.html">Ver produto</a>
+    </div>
+
+  </div>
+</section>
+
+
+<section>
+<div class="banner-promocional">
+<img src="image/banner.png">
+</div>
+
+</section>
+
+<footer>
+  <p>© 2026 PortelaSports</p>
+</footer>
+
+<!-- LOGIN -->
+<div class="modal" id="loginModal">
+  <div class="modal-content">
+    <span class="close" onclick="closeLogin()">✖</span>
+    <h2>Login / Cadastro</h2>
+    <input id="user" placeholder="Usuário">
+    <input id="pass" type="password" placeholder="Senha">
+    <button onclick="login()">Entrar</button>
+    <button onclick="register()">Cadastrar</button>
+  </div>
+</div>
+
+<script defer src="js/menu.js"></script>
+<script defer src="js/login.js"></script>
+<script defer src="js/cart.js"></script>
+<script defer src="js/carousel.js"></script>
+
+</body>
+</html>

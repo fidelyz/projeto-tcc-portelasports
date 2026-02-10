@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Camiseta Dry Fit | PortelaSports</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="navbar">
+    <div class="logo"><img src="image/logo.jpeg" alt=""></div>
+
+    <button id="menuBtn">☰</button>
+
+    <div class="icons">
+      <button id="loginBtn">👤</button>
+      <a href="checkout.html" class="cart-link">
+        🛒 <span id="cartCount">0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="product-container">
+
+  <!-- GALERIA -->
+  <section class="product-gallery">
+    <img src="image/oculos-natação.png" alt="Camiseta Dry Fit Portela">
+  </section>
+
+  <!-- INFO -->
+  <section class="product-details">
+    <p class="breadcrumb">Home / Aquatico / Óculos</p>
+
+    <h1 class="product-title">Óculos de Natação</h1>
+
+    <div class="rating">
+      ⭐⭐⭐⭐☆ <span>(128 avaliações)</span>
+    </div>
+
+    <p class="price">R$ 39,90</p>
+    <p class="installments">ou 3x de R$ 13,30 sem juros</p>
+
+    <p class="description">
+      Camiseta Dry Fit Portela, desenvolvida para oferecer conforto,
+      respirabilidade e alto desempenho durante seus treinos.
+    </p>
+
+    <!-- TAMANHOS -->
+   
+
+    <!-- CTA -->
+    <button class="buy-btn" onclick="addToCart(2,'Óculos de Natação',39.40)">
+      Adicionar ao Carrinho
+    </button>
+
+    <p class="stock">✔ Produto em estoque</p>
+  </section>
+
+</main>
+
+<script src="js/cart.js"></script>
+</body>
+</html>

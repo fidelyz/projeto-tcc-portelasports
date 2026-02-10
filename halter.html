@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Camiseta Dry Fit | PortelaSports</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="navbar">
+    <div class="logo"><img src="image/logo.jpeg" alt=""></div>
+
+    <button id="menuBtn">☰</button>
+
+    <div class="icons">
+      <button id="loginBtn">👤</button>
+      <a href="checkout.html" class="cart-link">
+        🛒 <span id="cartCount">0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="product-container">
+
+  <!-- GALERIA -->
+  <section class="product-gallery">
+    <img src="image/halter.png" alt="Camiseta Dry Fit Portela">
+  </section>
+
+  <!-- INFO -->
+  <section class="product-details">
+    <p class="breadcrumb">Home / Equipamentos / Academia</p>
+
+    <h1 class="product-title">Halter Portela High Perform</h1>
+
+    <div class="rating">
+      ⭐⭐⭐⭐☆ <span>(128 avaliações)</span>
+    </div>
+
+    <p class="price">R$ 199,90 </p>
+    <p class="installments">ou 3x de R$ 66,64 sem juros</p>
+
+    <p class="description">
+      Linha de halteres Portela para equipar a sua academia ou espaço de treino!
+    </p>
+
+    <!-- TAMANHOS -->
+    <div class="sizes">
+      <span>Peso:</span>
+      <button>3 kg</button>
+      <button>5 kg</button>
+      <button>7 kg</button>
+      <button>10 kg</button>
+    </div>
+
+    <!-- CTA -->
+    <button class="buy-btn" onclick="addToCart(2,'Halter Portela High Perform',199.90)">
+      Adicionar ao Carrinho
+    </button>
+
+    <p class="stock">✔ Produto em estoque</p>
+  </section>
+
+</main>
+
+<script src="js/cart.js"></script>
+</body>
+</html>
